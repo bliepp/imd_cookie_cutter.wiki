@@ -5,20 +5,32 @@ The coding style of this project is based on [PEP 8](https://www.python.org/dev/
 * Use 4 spaces, not tabs. Your editor should have an option to automatically use spaces instead of tabs.
 * code and comment in english. Using other languages such as german makes everything confusing.
 
+## Comments
+Comments are written with a single hashtag `#`. Lines of code that are not currently used can be commented out by simply putting a single hashtag directly in front of it or at the beginning of the line. Normal comments that are used for clarifying stuff need a space after the hashtag and have to be intended correctly.
+```python
+#unused_code()
+# comment
+```
 
 ## Indentation
 The indentation style is the same for assigning values explicitly and calling a function with many arguments.
 The closing bracket should be one level deeper as the initial line. The values or arguments should be on the same level as the closing bracket.
 ```python
 #example 1
-myvar = [
+my_var = [
     value1,
     value2,
     value3
     ]
 
 # example 2
-myvar = (
+my_var = my_func(
+    value1,
+    param2=value2
+    )
+
+# example 3
+my_var = (
     bool1
     or (
         bool2
