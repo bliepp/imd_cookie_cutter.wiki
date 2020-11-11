@@ -45,7 +45,7 @@ class MyTutorialProcessor(imdcc.Processor):
 ```
 
 ## Using Selectors
-Using a Selector is pretty simple. Instantiate a Selector of your choice in the process class and use is its `contains` method to check if the atom is inside the Selector volume. You can choose between `imdcc.BoxSelector()`, which takes the origin position (`imdcc.Vector<N>D`) and the size (`imdcc.Vector<N>D`) as an argument, and `imdcc.SphereSelector()`, which takes the origin position (`imdcc.Vector<N>D`) and the radius (`int`/`float`) as an argument. Of course you could write your own Selector class.
+Using a Selector is pretty simple. Instantiate a Selector of your choice in the process class and use its `contains` method to check if the atom is inside the Selector volume. You can choose between `imdcc.BoxSelector()`, which takes the origin position (`imdcc.Vector<N>D`) and the size (`imdcc.Vector<N>D`) as an argument, and `imdcc.SphereSelector()`, which takes the origin position (`imdcc.Vector<N>D`) and the radius (`int`/`float`) as an argument. Of course you could write your own Selector class. For a tutorial see [Custom Selectors](../wiki/Custom-Selectors).
 
 ```python
 class MyTutorialProcessor(imdcc.Processor):
@@ -55,10 +55,10 @@ class MyTutorialProcessor(imdcc.Processor):
             imdcc.Vector3D(0, 0, 0), # origin
             10 # radius
         )
-        return sphere.contains(pos) # keep all atoms
+        return sphere.contains(pos) # keep all atoms locating in the sphere's volume
 ```
 
-This may be the condition too keep the atom and prevent it from being deleted. Working with boolean values makes the process versatile. For example, if you want to punch a hole in your atom configuration use `not myselector.contains(pos)`. A few other examples:
+This may be the condition to keep the atom and prevent it from being deleted. Working with boolean values makes the process versatile. For example, if you want to punch a hole in your atom configuration use `not myselector.contains(pos)`. A few other examples:
 
 ```python
 s1 = imdcc.WhateverSelector()
