@@ -2,10 +2,10 @@
 Selectors work in every dimension as long as its Vector types match and they don't try to access custom components (like `z`). This also means that a `SphereSelector` is a `CircleSelector` and a `BoxSelector` is a `RectangleSelector` in 2D.
 
 ## Base class
-imd_cookie_cutter contains a abstract boilerplate Selector class called `ISelectorStrategy`. Although you could write own base class with a `contains` method, it is highly recommended to use `ISelectorSrategy` to make your class work with functions like `isinstance()`.
+imd_cookie_cutter has an abstract boilerplate Selector class called `ISelectorStrategy`. Although you could write an own base class with a `contains` method yourself, it is highly recommended to use `ISelectorSrategy` to make your class work with functions like `isinstance()`.
 
 ## Creating your own class
-You base class needs at least one constructor parameter to even make sense. This parameter is its position. If you do not need any other parameters than the position you don't need to override the constructor (`__init__()`).
+Most Selector classes need at least one constructor parameter to even make sense. This parameter is its position. If you do not need any other parameters than the position you don't need to override the constructor (`__init__()`).
 
 ```python
 import imd_cookie_cutter as imdcc
@@ -33,7 +33,7 @@ class MySelector(imdcc.ISelectorStartegy):
         ...
     
     def contains(self, point):
-        is_inside = ... # check if point is inside of Selectors volume
+        is_inside = ... # check if point is inside of MySelector's volume
         return is_inside
 ```
 
