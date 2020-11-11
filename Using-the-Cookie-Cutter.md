@@ -18,10 +18,10 @@ class MyTutorialProcessor(imdcc.Processor):
         return keep_atom
 ```
 
-It's important to notice that the return value determines if the atoms are kept. There' no need to return the modified data.
+It's important to notice that the return value determines if the atoms are kept. There's no need to return the modified data.
 
 ### Running your custom cookie cutter
-Now that the inherited class produces valid objects it can be executed without a problem. Before running your cookie cutter you need to instantiate an object from it. Its initialization parameters are an input file, an output file and optionally the number of processes for multiprocessing (optional). Please use a `with` statement to open the input and output files to ensure that the files are closed afterwards. You could use cascading (or comma separated) `with` statements but using `ExitStack` looks much cleaner. The processor runs with `my_processor.execute()` or, since it's a functor, too, with `my_processor()`. Its arguments are the number of processes (again) and if additional info should be printed to the terminal (e.g. a progress bar). Both arguments are optional.
+Now that the inherited class produces valid objects it can be executed without a problem. Before running your cookie cutter you need to instantiate an object from it. Its initialization parameters are an input file, an output file and optionally the number of processes for multiprocessing (optional). Please use a `with` statement to open the input and output files to ensure that the files are closed afterwards. You could use cascading (or comma separated) `with` statements but using `ExitStack()` looks much cleaner. The processor runs with `my_processor.execute()` or, since it's a functor, too, with `my_processor()`. Its arguments are the number of processes (again) and if additional info should be printed to the terminal (e.g. a progress bar). Both arguments are optional.
 
 ```python
 from contextlib import ExitStack
