@@ -9,7 +9,7 @@ class MyTutorialProcessor(imdcc.Processor):
 ```
 
 ## Overriding the processing algorithm
-Since `imdcc.Processor` is an abstract class you will need to override the abstract methods to create valid instances of this class. Luckily there's only one abstract method you need to override. The method `process` is the method used to determine if an atom should be kept, deleted or changed and is called for every atom in your checkpoint file. Its parameters are the obligatory `self` and the atom's data. By default, `data` is a dictionary with keys based on IMD checkpoint headers. If you use something else than IMD you need to apply valid headers to your checkpoint files in the format `#C key1 key2 key3 ...` or override the `__read_data` method. More on that later.
+Since `imdcc.Processor` is an abstract class you will need to override the abstract methods to create valid instances of this class. Luckily there's only one abstract method you need to override. The method `process` is the method used to determine if an atom should be kept, deleted or changed and is called for every atom in your checkpoint file. Its parameters are the obligatory `self` and the atom's data. By default, `data` is a dictionary with keys based on IMD checkpoint headers. If you use something else than IMD you need to apply valid headers to your checkpoint files in the format `#C key1 key2 key3 ...` or override the `__read_data` method. More on that in the tutorial [Custom data reading](../Custom-data-reading).
 
 ```python
 class MyTutorialProcessor(imdcc.Processor):
