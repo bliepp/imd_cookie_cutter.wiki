@@ -35,7 +35,7 @@ with ExitStack() as stack:
 ```
 
 ## Modifying the atom's data
-Since the `data` parameter is a dictionary by default it is passed by reference. Therefore changing data is pretty simple. There' no need to return the modified data.
+Since the `data` parameter is a dictionary by default it is passed by reference. Therefore changing data is pretty simple. There's no need to return the modified data.
 
 ```python
 class MyTutorialProcessor(imdcc.Processor):
