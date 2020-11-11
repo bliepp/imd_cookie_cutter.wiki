@@ -77,7 +77,7 @@ if s1.contains():
 ```
 
 ### Using multiple selectors
-Instead of combining multiple Selectors manually one could utilize sets (or lists) and its comprehensions with `any` or `all` functions. This allows for the code too look cleaner.
+Instead of combining multiple Selectors manually one could utilize lists (or sets) and its comprehensions with `any` or `all` functions. This allows for the code too look cleaner.
 
 ```python
 s1 = imdcc.WhateverSelector()
@@ -88,3 +88,5 @@ myset = {s1, s2}
 intersection = all({s.contains(pos) for s in myset})
 combination = any({s.contains(pos) for s in myset})
 ```
+
+Since sets only store identical values once `all` and `any` work fine with sets, which have a maximum of two unordered values for boolean values. Other (probably custom) functions might not work with a set. In this case you will need a list with a list comprehension.
