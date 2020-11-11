@@ -1,5 +1,5 @@
 ## Dimension of Selectors
-Selectors work in every dimension as long as its Vector types match. This also means that a `SphereSelector` is a `CircleSelector` and a `BoxSelector` is a `RectangleSelector` in 2D.
+Selectors work in every dimension as long as its Vector types match and they don't try to access custom components (like `z`). This also means that a `SphereSelector` is a `CircleSelector` and a `BoxSelector` is a `RectangleSelector` in 2D.
 
 ## Base class
 imd_cookie_cutter contains a abstract boilerplate Selector class called `ISelectorStrategy`. Although you could write own base class with a `contains` method, it is highly recommended to use `ISelectorSrategy` to make your class work with functions like `isinstance()`.
