@@ -4,5 +4,5 @@ Welcome to the imd_cookie_cutter wiki!
 * [Coding Style](Coding-Style)
 * [Class Reference](Class-Reference)
 * [Tutorials](Tutorials)
-  * [Example Cookie Cutter](Example-Cookie-Cutter)
+  * [Using the Cookie Cutter](Using-the-Cookie-Cutter)
   * [Custom Selectors](Custom-Selectors)
