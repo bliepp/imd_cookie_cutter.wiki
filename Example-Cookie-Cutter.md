@@ -1,5 +1,5 @@
 ## Basics
-Inheriting from the `Processor` class might be the simplest and easiest way to use the IMD Cookie Cutter. This way you only need to override one method/function utilizing the functionality that was implemented previously (such as multiprocessing, data handling, etc). Import `imd_cookie_cutter` as `imdcc` and create a child class of `imdcc.Processor`.
+Inheriting from the `Processor` class might be the simplest and easiest way to use the imd_cookie_cutter. This way you only need to override one method/function utilizing the functionality that was implemented previously (such as multiprocessing, data handling, etc). Import `imd_cookie_cutter` as `imdcc` and create a child class of `imdcc.Processor`.
 
 ```python
 import imd_cookie_cutter as imdcc
