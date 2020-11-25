@@ -102,5 +102,5 @@ class MyTutorialProcessor(imdcc.Processor):
     
     def process(self, data):
         pos = imdcc.Vector3D(data["x"], data["y"], data["z"])
-        return self.my_selector.contains(pos) # keep all atoms located in the sphere's volume
+        return self.my_selector.contains(pos) # keep all atoms located selector
 ```
