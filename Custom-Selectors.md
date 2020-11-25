@@ -32,10 +32,12 @@ class MySelector(imdcc.ISelectorStartegy):
         self.__param3 = param3
         ...
     
-    def contains(self, point):
+    def contains(self, point, strict=False):
         is_inside = ... # check if point is inside of MySelector's volume
         return is_inside
 ```
+
+While the `contains` method checks if the given `point` (of type `imdcc.Vector<N>D`) is inside the the custom volume (defined by `self.position` and other custom parameters) it should also get the boolean argument `strict` (defaults to `False`). This should be used to define whether atoms at the border of the condition should be counted as containing or not. On a spherical Selector for example this would define if it will check for `< self.radius` or `<= self.radius`. If you don't need it just keep it as an argument but never use it.
 
 ## Using Vectors
 The parameter `point` in the `contains` method usually is of type `imdcc.Vector<N>D` where `<N>` stands for a dimension (e.g. `imdcc.Vector3D`). Adding and subtracting Vectors should work fine. Multiplying two Vectors returns the dot product of both. Multiplying a Vector and a scalar (`int`, `float` or `bool`) works fine, too. Prebuild Vector classes are
