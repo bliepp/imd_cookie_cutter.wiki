@@ -38,7 +38,7 @@ my_var = (
         )
     )
 ```
-This way the isolated block is represented visually. There is no need break up every line. Feel free to mix line braking and one-liners.
+This way the isolated block is represented visually. There is no need to break up every line. Feel free to mix line braking and one-liners.
 
 ## Naming conventions
 There are three different naming styles with different use cases.
