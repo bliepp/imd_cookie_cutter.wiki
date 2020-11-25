@@ -90,3 +90,17 @@ combination = any({s.contains(pos) for s in myset})
 ```
 
 Since sets only store identical values once `all` and `any` work fine with sets, which have a maximum of two unordered values for boolean values. Other (probably custom) functions might not work with a set. In this case you will need a list with a list comprehension.
+
+## A word about efficiency
+This module is designed to work very memory efficient since it will never load the whole configuration file into memory but only the current line. Since the above examples instantiate the needed Selectors again and again for every line a more efficient way to implement them would be to define them in the `__init__` method like the following example demonstrates. A detailed example of that can be found in the example folder of the code repository.
+
+```python
+class MyTutorialProcessor(imdcc.Processor):
+    def __init__(self, infile, outfile, nprocs=0):
+        super().__init__(infile, outfile, nprocs)
+        self.my_selector = imdcc.WhateverSelector()
+    
+    def process(self, data):
+        pos = imdcc.Vector3D(data["x"], data["y"], data["z"])
+        return self.my_selector.contains(pos) # keep all atoms located in the sphere's volume
+```
