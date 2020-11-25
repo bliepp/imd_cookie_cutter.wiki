@@ -76,4 +76,4 @@ myfunc(a, param2=b)
 * Exception may be sets of dummy classes or functions. They are surrounded by two blank lines as a block and may have less or no spacing in between.
 * The first child of a class (e.g. the `__init__`-method) doesn't need a blank line before them.
 * Methods and attributes of classes are surrounded by one blank line.
-* Single or double blank lines can be set to improve readability and separate logical block.
+* Single or double blank lines can be set to improve readability and separate logical blocks.
