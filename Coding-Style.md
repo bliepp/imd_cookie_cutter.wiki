@@ -14,7 +14,7 @@ Comments are written with a single hashtag `#`. Lines of code that are not curre
 
 ## Indentation
 The indentation style is the same for assigning values explicitly and calling a function with many arguments.
-The closing bracket should be one level deeper as the initial line. The values or arguments should be on the same level as the closing bracket.
+The closing bracket should be one level deeper as the initial line. The values or arguments should be on the same level as the closing bracket. Operators should be at the beginning of the line, not on the end.
 ```python
 #example 1
 my_var = [
