@@ -1,5 +1,5 @@
 ## Basics
-By default every `imdcc.Processor` (sub-)class uses the same data reading method. This method is specialized on IMD checkpoint files and will fail if the given file has no header in IMD checkpoint style. You will have to options:
+By default every `imdcc.Processor` (sub-)class uses the same data reading method. This method is specialized on IMD checkpoint files and will fail if the given file has no header in IMD checkpoint style. You will have two options:
 
 ### Adding a header manually to your input file
 The data file needs a header line containing the columns names. It has to be in the format of `#C key1 key2 key3 ...` with as many keys as you have columns. The keys are the keys used in the dictionary `data` to access specific values. The header needs to end using a line with just `#E`.
