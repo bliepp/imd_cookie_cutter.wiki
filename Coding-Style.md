@@ -56,7 +56,7 @@ As written in *Naming conventions* (module) files are written in `lower_case_wit
 
 ## Spacing at function arguments, assignments and operators
 * Feel free to set spacing at brackets where you like them most but keep it consistent.
-* On assignments and operators use a space before and after. On the `*` operator you may discard the both spaces.
+* On assignments and operators use a space before and after. On the `*` operator you may discard both spaces.
 * On function arguments don't use a space around `=` but between the arguments.
 * After commas there must be a space, before commas there must not be a space.
 ```python
