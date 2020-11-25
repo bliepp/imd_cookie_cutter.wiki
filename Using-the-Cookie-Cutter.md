@@ -55,7 +55,7 @@ class MyTutorialProcessor(imdcc.Processor):
             imdcc.Vector3D(0, 0, 0), # origin
             10 # radius
         )
-        return sphere.contains(pos) # keep all atoms locating in the sphere's volume
+        return sphere.contains(pos) # keep all atoms located in the sphere's volume
 ```
 
 This may be the condition to keep the atom and prevent it from being deleted. Working with boolean values makes the process versatile. For example, if you want to punch a hole in your atom configuration use `not myselector.contains(pos)`. A few other examples:
