@@ -3,7 +3,7 @@ The coding style of this project is based on [PEP 8](https://www.python.org/dev/
 ## Basics
 * Lines of code can be as long as 99 characters. Reducing line length to under 72 characters is still preferred.
 * Use 4 spaces, not tabs. Your editor should have an option to automatically use spaces instead of tabs.
-* code and comment in english. Using other languages such as german makes everything confusing.
+* Code and comment in english. Using other languages such as german makes everything confusing.
 
 ## Comments
 Comments are written with a single hashtag `#`. Lines of code that are not currently used can be commented out by simply putting a single hashtag directly in front of it or at the beginning of the line. Normal comments that are used for clarifying stuff need a space after the hashtag and have to be intended correctly.
