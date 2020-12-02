@@ -72,7 +72,7 @@ combination = s1.contains(pos) or s2.contains(pos)
 Of course, the results of the `contains` method may be used for other things, e.g. for changing the type:
 
 ```python
-if s1.contains():
+if s1.contains(pos):
     data["type"] = 1
 ```
 
