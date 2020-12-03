@@ -1,5 +1,5 @@
 ### Navigation
-* [Home](Home)
+* [Installation Guide](Installation Guide)
 * [Class Reference](Class-Reference)
 * [Tutorials](Tutorials)
   * [Using the Cookie Cutter](Using-the-Cookie-Cutter)
