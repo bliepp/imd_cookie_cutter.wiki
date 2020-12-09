@@ -32,5 +32,5 @@ class MyTutorialProcessor(imdcc.Processor):
     
     def __reading_data(self, line):
         data = line.strip().split()
-        return data # returns every row as a list (not dict) of strings (convert type of needed)
+        return data # returns every row as a list (not dict) of strings (convert type if needed)
 ```
