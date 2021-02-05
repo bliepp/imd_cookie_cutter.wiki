@@ -48,11 +48,11 @@ There are three different naming styles with different use cases.
 * `lowerCamelCase` / `Capitalized_With_Underscores`: Don't use this!
 
 ### Classes and methods
-* Always use `self` as first argument for the first argument of a method
+* Always use `self` as first argument of a method
 * If the method is a `@classmethod` use `cls`
 
 ## File naming
-As written in *Naming conventions* (module) files are written in `lower_case_with_underscores`. I highly recommend prefixing your python modules with an double underscore (`__mymodule.py`) and load the content explicitly in the `__init__.py` of the package. This way the module itself is some sort of private to the module user.
+As written in *Naming conventions* (module) files are written in `lower_case_with_underscores`. I highly recommend prefixing your python modules with a double underscore (`__mymodule.py`) and load the content explicitly in the `__init__.py` of the package. This way the module itself is some sort of private to the module user.
 
 ## Spacing at function arguments, assignments and operators
 * Feel free to set spacing at brackets where you like them most but keep it consistent.
